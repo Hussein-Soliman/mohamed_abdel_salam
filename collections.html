@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collections &amp; Jewelry Types — Mohamed Abdel Salam Jewellery</title>
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" type="image/jpeg" href="assets/121615936_995812524164479_75572158100787_8181bb.jpg.jpg">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-gold selection:text-light-on-primary">
+<div class="mas-sample" role="note">Sample build for review · weights, descriptions and photos are placeholders</div>
+<div class="mas-v mas-v-desktop" data-variant="desktop">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary text-center py-2.5 px-4">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase">
+        Fine Jewellery Since 1956 · Certified Diamond Traders &amp; Graders · Alexandria Showrooms
+      </p>
+    </div>
+
+    <!-- Header & Navigation (Shell Parity with Homepage) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 grid grid-cols-3 items-center">
+        <div class="flex items-center gap-5">
+          <button type="button" onclick="openGlobalNav()" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="w-10 h-10 inline-flex items-center justify-center text-light-on-surface hover:text-light-primary-container transition-colors shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <nav aria-label="Primary navigation">
+            <ul class="flex items-center gap-6">
+              <li><a href="index.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change">Home</a></li>
+              <li><a href="#collections-browser" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-primary-container border-b border-light-primary-container pb-1">Collections</a></li>
+              <li><a href="#jewelry-types-filter" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change">Jewelry Types</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <a href="index.html" class="flex items-center justify-center gap-3">
+          <img src="assets/inline-eb39a44c07.png" alt="Mohamed Abdel Salam Jewellery official logo" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <span class="flex flex-col leading-none">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-light-on-surface">Mohamed Abdel Salam</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary-container mt-1">Jewellery · Since 1956</span>
+          </span>
+        </a>
+
+        <nav aria-label="Secondary navigation" class="flex items-center justify-end gap-6">
+          <a href="index.html#about" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change">About</a>
+          <a href="index.html#contact" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change">Contact</a>
+          <a href="product.html" aria-label="Open Reservation Bag" class="inline-flex items-center gap-2 px-4 py-2 border border-light-outline-variant text-light-on-surface hover:border-gold hover:text-light-primary-container transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tabular-nums">Bag (0)</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Title Header -->
+      <section class="py-section-md bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg text-center flex flex-col items-center gap-4">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary-container">Catalog &amp; Reservation</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+            Collections &amp; Jewelry Types
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-2xl">
+            Explore 18K Egyptian Gold, 18K Italian Gold, and 21K Gold independently by collection or jewelry type. Every piece is presented by gram weight for private WhatsApp reservation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Gold Collection Selector -->
+      <section id="collections-browser" class="py-10 bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-6">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary-container">1. Browse by Gold Collection</span>
+            <span id="resultsCount" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Showing 14 pieces</span>
+          </div>
+
+          <div class="grid grid-cols-4 gap-4" role="tablist" aria-label="Gold Collections">
+            <button type="button" onclick="setCollection(&#39;All&#39;)" id="col-All" class="col-tab p-5 text-left border border-light-primary bg-light-primary text-light-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="title-lg" class="block font-headline text-title-lg">All Collections</span>
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase mt-1 opacity-80">14 Curated Pieces</span>
+            </button>
+
+            <button type="button" onclick="setCollection(&#39;18K Egyptian Gold&#39;)" id="col-18K Egyptian Gold" class="col-tab p-5 text-left border border-light-outline-variant bg-light-surface-container text-light-on-surface hover:border-gold transition-colors duration-state-change">
+              <span data-design-text-token="title-lg" class="block font-headline text-title-lg">18K Egyptian Gold</span>
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-light-primary-container mt-1">Heritage &amp; Calligraphy</span>
+            </button>
+
+            <button type="button" onclick="setCollection(&#39;18K Italian Gold&#39;)" id="col-18K Italian Gold" class="col-tab p-5 text-left border border-light-outline-variant bg-light-surface-container text-light-on-surface hover:border-gold transition-colors duration-state-change">
+              <span data-design-text-token="title-lg" class="block font-headline text-title-lg">18K Italian Gold</span>
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-light-primary-container mt-1">Sculptural &amp; Links</span>
+            </button>
+
+            <button type="button" onclick="setCollection(&#39;21K Gold&#39;)" id="col-21K Gold" class="col-tab p-5 text-left border border-light-outline-variant bg-light-surface-container text-light-on-surface hover:border-gold transition-colors duration-state-change">
+              <span data-design-text-token="title-lg" class="block font-headline text-title-lg">21K Gold</span>
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-light-primary-container mt-1">High-Karat Classics</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jewelry Type Filter Bar -->
+      <section id="jewelry-types-filter" class="py-6 bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Jewelry Types">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant mr-2">2. Jewelry Type:</span>
+            <button type="button" onclick="setType(&#39;All&#39;)" id="type-All" class="type-chip px-4 py-2 border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md uppercase transition-colors">All Types</button>
+            <button type="button" onclick="setType(&#39;Rings&#39;)" id="type-Rings" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Rings</button>
+            <button type="button" onclick="setType(&#39;Bracelets&#39;)" id="type-Bracelets" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Bracelets</button>
+            <button type="button" onclick="setType(&#39;Necklaces&#39;)" id="type-Necklaces" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Necklaces</button>
+            <button type="button" onclick="setType(&#39;Bangles&#39;)" id="type-Bangles" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Bangles</button>
+            <button type="button" onclick="setType(&#39;Chains&#39;)" id="type-Chains" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Chains</button>
+            <button type="button" onclick="setType(&#39;Earrings&#39;)" id="type-Earrings" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Earrings</button>
+            <button type="button" onclick="setType(&#39;Jewelry Sets&#39;)" id="type-Jewelry Sets" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Jewelry Sets</button>
+            <button type="button" onclick="setType(&#39;Pendants&#39;)" id="type-Pendants" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Pendants</button>
+            <button type="button" onclick="setType(&#39;Anklets&#39;)" id="type-Anklets" class="type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors">Anklets</button>
+          </div>
+
+          <button type="button" onclick="resetAll()" class="px-4 py-2 border border-light-outline-variant font-label text-label-md uppercase text-light-on-surface-variant hover:border-gold hover:text-light-on-surface">
+            Reset
+          </button>
+        </div>
+      </section>
+
+      <!-- Full Catalog Grid -->
+      <section id="catalog-results" class="py-section-md bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div id="collectionsGrid" class="grid grid-cols-4 gap-6 items-stretch">
+            <!-- Populated by inline script -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity with Homepage) -->
+    <footer class="bg-footer-bg text-footer-ink pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="grid grid-cols-12 gap-10 pb-12 border-b border-dark-outline-variant">
+          <div class="col-span-4 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <img src="assets/inline-eb39a44c07.png" alt="Mohamed Abdel Salam Jewellery logo" class="w-11 h-11 rounded-full object-cover">
+              <div>
+                <span data-design-text-token="title-md" class="block font-headline text-title-md uppercase text-light-on-primary">Mohamed Abdel Salam</span>
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-footer-gold">Jewellery · Since 1956</span>
+              </div>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-footer-ink text-balance max-w-xs">
+              Specialized in fine jewelry since 1956. Certified diamond traders &amp; graders. Showrooms in Alexandria.
+            </p>
+          </div>
+
+          <div class="col-span-2">
+            <h4 data-design-text-token="label-md" class="font-label text-label-md uppercase text-footer-gold mb-4">Navigation</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li><a href="index.html" class="font-body text-body-sm hover:text-footer-gold">Home</a></li>
+              <li><a href="#collections-browser" class="font-body text-body-sm hover:text-footer-gold">Collections</a></li>
+              <li><a href="#jewelry-types-filter" class="font-body text-body-sm hover:text-footer-gold">Jewelry Types</a></li>
+              <li><a href="index.html#about" class="font-body text-body-sm hover:text-footer-gold">About</a></li>
+              <li><a href="index.html#contact" class="font-body text-body-sm hover:text-footer-gold">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-span-3 flex flex-col gap-4">
+            <div>
+              <h4 data-design-text-token="label-md" class="font-label text-label-md uppercase text-footer-gold mb-3">Gold Collections</h4>
+              <ul class="flex flex-col gap-2">
+                <li><button type="button" onclick="setCollection(&#39;18K Egyptian Gold&#39;)" class="font-body text-body-sm hover:text-footer-gold text-left">18K Egyptian Gold</button></li>
+                <li><button type="button" onclick="setCollection(&#39;18K Italian Gold&#39;)" class="font-body text-body-sm hover:text-footer-gold text-left">18K Italian Gold</button></li>
+                <li><button type="button" onclick="setCollection(&#39;21K Gold&#39;)" class="font-body text-body-sm hover:text-footer-gold text-left">21K Gold</button></li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-design-text-token="label-md" class="font-label text-label-md uppercase text-footer-gold mb-2">Jewelry Types</h4>
+              <p class="font-body text-body-sm text-footer-ink">Rings · Bracelets · Necklaces · Bangles · Chains · Earrings · Jewelry Sets · Pendants · Anklets</p>
+            </div>
+          </div>
+
+          <div class="col-span-3">
+            <h4 data-design-text-token="label-md" class="font-label text-label-md uppercase text-footer-gold mb-4">Connect</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li><a href="https://www.instagram.com/masjewellery1956/" target="_blank" rel="noopener" class="font-body text-body-sm hover:text-footer-gold">Instagram: @masjewellery1956</a></li>
+              <li><a href="https://www.instagram.com/masdiamonds1956/" target="_blank" rel="noopener" class="font-body text-body-sm hover:text-footer-gold">Diamonds: @masdiamonds1956</a></li>
+              <li><span class="font-body text-body-sm">Semouha: 01031126263</span></li>
+              <li><span class="font-body text-body-sm">Mansheya: 03 4809504</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex items-center justify-between text-footer-ink">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Mohamed Abdel Salam Jewellery. All rights reserved.</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Catalog &amp; WhatsApp Reservation</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Product Details & WhatsApp Reservation Modal -->
+  <dialog id="productModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modalTitle" class="bg-light-surface text-light-on-surface border border-light-outline-variant p-0 max-w-2xl w-full m-auto backdrop:bg-espresso/60">
+    <div class="grid grid-cols-1 md:grid-cols-2">
+      <div class="bg-light-surface-container-lowest p-8 flex items-center justify-center border-b md:border-b-0 md:border-r border-light-outline-variant">
+        <img id="modalImg" src alt class="w-64 h-64 object-contain mix-blend-multiply">
+      </div>
+      <div class="p-8 flex flex-col justify-between gap-6">
+        <div>
+          <div class="flex items-start justify-between gap-4">
+            <span id="modalCollection" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary-container"></span>
+            <button type="button" onclick="document.getElementById(&#39;productModal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 inline-flex items-center justify-center border border-light-outline-variant text-light-on-surface hover:border-gold">
+              <span class="material-symbols-outlined text-body-lg">close</span>
+            </button>
+          </div>
+          <h3 id="modalTitle" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mt-2"></h3>
+          <p id="modalType" data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant mt-1"></p>
+
+          <div class="mt-5 py-4 border-y border-light-outline-variant flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Weight</span>
+              <span id="modalWeight" class="font-body text-body-md text-light-on-surface tabular-nums font-medium"></span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Gold Collection</span>
+              <span id="modalCollectionVal" class="font-body text-body-sm text-light-on-surface"></span>
+            </div>
+          </div>
+
+          <div class="mt-4 bg-light-surface-container p-3 border border-light-outline-variant">
+            <span class="block font-label text-label-sm uppercase text-light-primary-container mb-1">WhatsApp Inquiry Message</span>
+            <p id="modalWhatsappMsg" class="font-body text-body-sm text-light-on-surface-variant whitespace-pre-line"></p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <button type="button" id="modalWhatsappBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-whatsapp text-on-whatsapp font-label text-label-md uppercase hover:bg-light-primary transition-colors">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">Reserve via WhatsApp</span>
+          </button>
+          <span id="whatsappStatus" class="font-body text-body-sm text-light-primary-container text-center min-h-5"></span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  
+  <!-- Global Slide-Out Navigation Menu -->
+  <div id="globalNavOverlay" onclick="closeGlobalNav()" class="fixed inset-0 z-40 bg-espresso/40 opacity-0 pointer-events-none transition-opacity duration-drawer-enter" aria-hidden="true"></div>
+  <aside id="globalNavDrawer" aria-label="Global Navigation Menu" class="fixed inset-y-0 left-0 z-50 w-80 max-w-full bg-light-surface text-light-on-surface border-r border-light-outline-variant flex flex-col -translate-x-full transition-transform duration-drawer-enter">
+    <header class="px-6 h-20 border-b border-light-outline-variant flex items-center justify-between shrink-0">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <img src="assets/inline-eb39a44c07.png" alt="Mohamed Abdel Salam Jewellery logo" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+        <span class="flex flex-col leading-none">
+          <span class="font-headline text-title-md uppercase text-light-on-surface">Mohamed Abdel Salam</span>
+          <span class="font-label text-label-sm uppercase text-light-primary-container mt-0.5">Jewellery · Since 1956</span>
+        </span>
+      </a>
+      <button type="button" onclick="closeGlobalNav()" aria-label="Close navigation menu" class="w-9 h-9 inline-flex items-center justify-center border border-light-outline-variant text-light-on-surface hover:border-light-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="globalNavBody" class="flex-1 overflow-y-auto px-6 py-5 flex flex-col gap-6"></div>
+  </aside>
+  
+
+
+
+</div>
+<div class="mas-v mas-v-mobile" data-variant="mobile">
+
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary text-center py-2 px-3">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase">
+        Fine Jewellery Since 1956 · Alexandria Showrooms
+      </p>
+    </div>
+
+    <!-- Compact Mobile Header (Shell Parity with HomepageMobile) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between">
+        <button type="button" onclick="openGlobalNav()" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="w-10 h-10 inline-flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg">menu</span>
+        </button>
+
+        <a href="index.html" class="flex items-center gap-2">
+          <img src="assets/inline-eb39a44c07.png" alt="Mohamed Abdel Salam Jewellery official logo" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <span data-design-text-token="title-md" class="font-headline text-title-md uppercase text-light-on-surface">MAS Jewellery</span>
+        </a>
+
+        <a href="index.html" class="font-label text-label-sm uppercase text-light-primary-container">Home</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Mobile Collections Header -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-6 text-center">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary-container">Catalog &amp; Reservation</span>
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface mt-1">Collections</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-2">
+          Browse by Gold Collection and Jewelry Type. Weight shown in grams.
+        </p>
+      </section>
+
+      <!-- Dual-Level Mobile Filters -->
+      <section class="px-gutter-md py-4 bg-light-surface border-b border-light-outline-variant flex flex-col gap-3">
+        <div class="grid grid-cols-2 gap-2">
+          <select id="mcFilter" onchange="renderMCollections()" aria-label="Gold Collection" class="bg-light-surface-container border border-light-outline-variant px-3 py-2.5 font-label text-label-sm uppercase text-light-on-surface">
+            <option value="All">All Gold</option>
+            <option value="18K Egyptian Gold">18K Egyptian</option>
+            <option value="18K Italian Gold">18K Italian</option>
+            <option value="21K Gold">21K Gold</option>
+          </select>
+
+          <select id="mtFilter" onchange="renderMCollections()" aria-label="Jewelry Type" class="bg-light-surface-container border border-light-outline-variant px-3 py-2.5 font-label text-label-sm uppercase text-light-on-surface">
+            <option value="All">All Types</option>
+            <option value="Rings">Rings</option>
+            <option value="Bracelets">Bracelets</option>
+            <option value="Necklaces">Necklaces</option>
+            <option value="Bangles">Bangles</option>
+            <option value="Chains">Chains</option>
+            <option value="Earrings">Earrings</option>
+            <option value="Jewelry Sets">Jewelry Sets</option>
+            <option value="Pendants">Pendants</option>
+            <option value="Anklets">Anklets</option>
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span id="mCount" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">14 pieces</span>
+          <button type="button" onclick="resetMFilters()" class="font-label text-label-sm uppercase text-light-primary-container">Reset Filters</button>
+        </div>
+      </section>
+
+      <!-- Mobile 2-Column Catalog Grid -->
+      <section class="px-gutter-md py-6 bg-light-surface">
+        <div id="mcGrid" class="grid grid-cols-2 gap-3 items-stretch"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer (Shell Parity with HomepageMobile) -->
+    <footer class="bg-footer-bg text-footer-ink py-10 px-gutter-md">
+      <div class="flex items-center gap-3 mb-4">
+        <img src="assets/inline-eb39a44c07.png" alt="Logo" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <span class="block font-headline text-title-md uppercase text-light-on-primary">Mohamed Abdel Salam</span>
+          <span class="block font-label text-label-sm uppercase text-footer-gold">Jewellery · Since 1956</span>
+        </div>
+      </div>
+      <p class="font-body text-body-sm text-footer-ink mb-4">18K Egyptian Gold · 18K Italian Gold · 21K Gold</p>
+      <div class="flex flex-col gap-1.5 border-t border-dark-outline-variant pt-4">
+        <a href="https://www.instagram.com/masjewellery1956/" target="_blank" rel="noopener" class="font-body text-body-sm text-footer-gold">@masjewellery1956</a>
+        <span class="font-body text-body-sm">© 2026 Mohamed Abdel Salam Jewellery</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobileDrawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" class="bg-light-surface text-light-on-surface border-r border-light-outline-variant p-6 w-72 max-w-full min-h-[884px] m-0 backdrop:bg-espresso/50" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <header class="flex items-center justify-between border-b border-light-outline-variant pb-4 mb-6">
+      <span class="font-headline text-title-lg text-light-on-surface">Menu</span>
+      <button type="button" onclick="document.getElementById(&#39;mobileDrawer&#39;).close()" aria-label="Close menu" class="w-9 h-9 inline-flex items-center justify-center border border-light-outline-variant">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-4">
+      <a href="index.html" class="font-label text-label-lg uppercase">Home</a>
+      <a href="#" onclick="document.getElementById(&#39;mobileDrawer&#39;).close()" class="font-label text-label-lg uppercase text-light-primary-container">Collections</a>
+      <a href="index.html#about" class="font-label text-label-lg uppercase">About</a>
+      <a href="index.html#contact" class="font-label text-label-lg uppercase">Contact</a>
+    </nav>
+  </dialog>
+
+  <!-- Mobile Product Details & WhatsApp Modal -->
+  <dialog id="mModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-light-surface text-light-on-surface border border-light-outline-variant p-5 w-11/12 max-w-sm m-auto backdrop:bg-espresso/60">
+    <div class="flex items-start justify-between mb-3">
+      <span id="mModalCol" class="font-label text-label-sm uppercase text-light-primary-container"></span>
+      <button type="button" onclick="document.getElementById(&#39;mModal&#39;).close()" aria-label="Close" class="w-8 h-8 inline-flex items-center justify-center border border-light-outline-variant">
+        <span class="material-symbols-outlined text-body-md">close</span>
+      </button>
+    </div>
+    <div class="bg-light-surface-container-lowest p-4 flex items-center justify-center mb-4">
+      <img id="mModalImg" src alt class="w-44 h-44 object-contain mix-blend-multiply">
+    </div>
+    <h3 id="mModalTitle" class="font-headline text-title-lg text-light-on-surface"></h3>
+    <p id="mModalType" class="font-label text-label-sm uppercase text-light-on-surface-variant mt-1"></p>
+    <p id="mModalWeight" class="font-body text-body-md text-light-on-surface tabular-nums mt-2"></p>
+    <button type="button" onclick="document.getElementById(&#39;mWaNote&#39;).textContent=&#39;WhatsApp reservation ready — connect official number to send.&#39;;" class="mt-4 w-full py-3.5 bg-whatsapp text-on-whatsapp font-label text-label-md uppercase inline-flex items-center justify-center gap-2">
+      <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+      <span>Reserve via WhatsApp</span>
+    </button>
+    <p id="mWaNote" class="font-body text-body-sm text-light-primary-container text-center mt-2"></p>
+  </dialog>
+
+  
+  <!-- Global Slide-Out Navigation Menu -->
+  <div id="globalNavOverlay" onclick="closeGlobalNav()" class="fixed inset-0 z-40 bg-espresso/40 opacity-0 pointer-events-none transition-opacity duration-drawer-enter" aria-hidden="true"></div>
+  <aside id="globalNavDrawer" aria-label="Global Navigation Menu" class="fixed inset-y-0 left-0 z-50 w-80 max-w-full bg-light-surface text-light-on-surface border-r border-light-outline-variant flex flex-col -translate-x-full transition-transform duration-drawer-enter">
+    <header class="px-5 h-16 border-b border-light-outline-variant flex items-center justify-between shrink-0">
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="assets/inline-eb39a44c07.png" alt="Mohamed Abdel Salam Jewellery logo" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant">
+        <span class="font-headline text-title-md uppercase text-light-on-surface">MAS Jewellery</span>
+      </a>
+      <button type="button" onclick="closeGlobalNav()" aria-label="Close navigation menu" class="w-9 h-9 inline-flex items-center justify-center border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="globalNavBody" class="flex-1 overflow-y-auto px-5 py-5 flex flex-col gap-5"></div>
+  </aside>
+  
+
+
+
+</div>
+<script src="js/config.js"></script>
+<script src="js/catalog.js"></script>
+<script>/* desktop */
+(function(){
+
+    const ALL_PRODUCTS = [
+      { name: "Calligraphy Medallion Bangle", collection: "18K Egyptian Gold", type: "Bangles", weight: "9.05 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_56b376.jpg.jpg" },
+      { name: "Presidential Link Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "10.30 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_730983.jpg.jpg" },
+      { name: "Sculpted Knot Diamond Ring", collection: "18K Italian Gold", type: "Rings", weight: "3.30 g", img: "assets/whatsapp_image_2026_12_04_at_5_53_40_pm_19d620.jpg.jpg" },
+      { name: "Filigree Lattice Bangle", collection: "18K Egyptian Gold", type: "Bangles", weight: "7.40 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_47_pm_594101.jpg.jpg" },
+      { name: "Architectural Pavé Arc Bangle", collection: "18K Italian Gold", type: "Bangles", weight: "12.60 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_48_pm_9ee9e7.jpg.jpg" },
+      { name: "Halo Medallion Necklace", collection: "18K Italian Gold", type: "Necklaces", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_47_pm_6f43d3.jpg.jpg" },
+      { name: "Two-Tone Link Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_77b95a.jpg.jpg" },
+      { name: "Tri-Tone Textured Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_48_pm_f2f1d1.jpg.jpg" },
+      { name: "Classic Beaded Signet Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_41_pm_ee24ca.jpg.jpg" },
+      { name: "Oval Calligraphy Halo Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_40_pm_2a05d7.jpg.jpg" },
+      { name: "Spiral Pavé Cluster Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_39_pm_ca8fc9.jpg.jpg" },
+      { name: "Starfish Stone-Set Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_38_pm_73d58f.jpg.jpg" },
+      { name: "Geometric Princess-Cut Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_37_pm_63dbe3.jpg.jpg" },
+      { name: "Polished Knot Gold Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_9ddf89.jpg.jpg" }
+    ];
+
+    let activeCollection = 'All';
+    let activeType = 'All';
+
+    function setCollection(col) {
+      activeCollection = col;
+      document.querySelectorAll('.col-tab').forEach(btn => {
+        const isActive = btn.id === 'col-' + col;
+        btn.className = isActive
+          ? 'col-tab p-5 text-left border border-light-primary bg-light-primary text-light-on-primary transition-colors duration-state-change'
+          : 'col-tab p-5 text-left border border-light-outline-variant bg-light-surface-container text-light-on-surface hover:border-gold transition-colors duration-state-change';
+      });
+      renderCollectionsGrid();
+    }
+
+    function setType(type) {
+      activeType = type;
+      document.querySelectorAll('.type-chip').forEach(btn => {
+        const isActive = btn.id === 'type-' + type;
+        btn.className = isActive
+          ? 'type-chip px-4 py-2 border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md uppercase transition-colors'
+          : 'type-chip px-4 py-2 border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md uppercase hover:border-gold transition-colors';
+      });
+      renderCollectionsGrid();
+    }
+
+    function resetAll() {
+      setCollection('All');
+      setType('All');
+    }
+
+    function renderCollectionsGrid() {
+      const filtered = ALL_PRODUCTS.filter(p =>
+        (activeCollection === 'All' || p.collection === activeCollection) &&
+        (activeType === 'All' || p.type === activeType)
+      );
+
+      document.getElementById('resultsCount').textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'piece' : 'pieces'}`;
+      const grid = document.getElementById('collectionsGrid');
+
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="col-span-4 py-16 px-8 text-center bg-light-surface-container border border-light-outline-variant flex flex-col items-center gap-4">
+            <span class="font-label text-label-md uppercase text-light-primary-container">Showroom Availability</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface">Available in Our Alexandria Showrooms</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              ${activeType} in ${activeCollection === 'All' ? 'our gold collections' : activeCollection} are curated in-store. Message us via WhatsApp for current weights and photographs.
+            </p>
+            <div class="flex items-center gap-3 mt-2">
+              <button type="button" onclick="resetAll()" class="px-6 py-3 border border-light-primary font-label text-label-md uppercase text-light-on-surface hover:bg-light-primary hover:text-light-on-primary">Show All Pieces</button>
+            </div>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface border border-light-outline-variant flex flex-col justify-between">
+          <div class="relative bg-light-surface-container-lowest aspect-square overflow-hidden flex items-center justify-center p-6">
+            <span data-design-text-token="label-sm" class="absolute top-3 left-3 font-label text-label-sm uppercase text-light-primary-container">${p.collection}</span>
+            <img src="${p.img}" alt="${p.name}" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-image-hover group-hover:scale-105">
+          </div>
+          <div class="p-5 flex flex-col gap-2">
+            <header class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">${p.type}</span>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">${p.name}</h3>
+            </header>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface tabular-nums">Weight: ${p.weight}</p>
+            <footer class="pt-2">
+              <button type="button" onclick="openProductModal('${p.name.replace(/'/g, "\\'")}')" class="w-full py-3 bg-light-primary text-light-on-primary font-label text-label-md uppercase transition-colors duration-state-change hover:bg-gold hover:text-light-on-primary-container">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openProductModal(name) {
+      const p = ALL_PRODUCTS.find(item => item.name === name);
+      if (!p) return;
+      document.getElementById('modalImg').src = p.img;
+      document.getElementById('modalImg').alt = p.name;
+      document.getElementById('modalCollection').textContent = p.collection;
+      document.getElementById('modalCollectionVal').textContent = p.collection;
+      document.getElementById('modalTitle').textContent = p.name;
+      document.getElementById('modalType').textContent = p.type;
+      document.getElementById('modalWeight').textContent = p.weight;
+
+      const msg = `Hello, I would like to inquire about this jewelry piece:\nProduct: ${p.name}\nGold Collection: ${p.collection}\nWeight: ${p.weight}`;
+      document.getElementById('modalWhatsappMsg').textContent = msg;
+      document.getElementById('whatsappStatus').textContent = '';
+      document.getElementById('modalWhatsappBtn').onclick = function() {
+        var __m=document.getElementById('modalWhatsappMsg');window.masOpenWa(__m?__m.textContent.replace(/\s+/g,' ').trim():'');
+      };
+      document.getElementById('productModal').showModal();
+    }
+
+    (function initFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const colParam = params.get('collection');
+      const catParam = params.get('category');
+      if (colParam) setCollection(colParam);
+      if (catParam) setType(catParam);
+      if (!colParam && !catParam) renderCollectionsGrid();
+    })();
+  
+;var __x={initFromQuery:(typeof initFromQuery==='function'?initFromQuery:null),openProductModal:(typeof openProductModal==='function'?openProductModal:null),renderCollectionsGrid:(typeof renderCollectionsGrid==='function'?renderCollectionsGrid:null),resetAll:(typeof resetAll==='function'?resetAll:null),setCollection:(typeof setCollection==='function'?setCollection:null),setType:(typeof setType==='function'?setType:null)};for(var __k in __x){if(__x[__k])window[__k]=__x[__k];}
+})();</script>
+<script>/* mobile */
+(function(){
+
+    const M_ALL = [
+      { name: "Calligraphy Medallion Bangle", collection: "18K Egyptian Gold", type: "Bangles", weight: "9.05 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_56b376.jpg.jpg" },
+      { name: "Presidential Link Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "10.30 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_730983.jpg.jpg" },
+      { name: "Sculpted Knot Diamond Ring", collection: "18K Italian Gold", type: "Rings", weight: "3.30 g", img: "assets/whatsapp_image_2026_12_04_at_5_53_40_pm_19d620.jpg.jpg" },
+      { name: "Filigree Lattice Bangle", collection: "18K Egyptian Gold", type: "Bangles", weight: "7.40 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_47_pm_594101.jpg.jpg" },
+      { name: "Architectural Pavé Arc Bangle", collection: "18K Italian Gold", type: "Bangles", weight: "12.60 g", img: "assets/whatsapp_image_2026_12_04_at_5_10_48_pm_9ee9e7.jpg.jpg" },
+      { name: "Halo Medallion Necklace", collection: "18K Italian Gold", type: "Necklaces", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_47_pm_6f43d3.jpg.jpg" },
+      { name: "Two-Tone Link Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_77b95a.jpg.jpg" },
+      { name: "Tri-Tone Textured Bracelet", collection: "18K Italian Gold", type: "Bracelets", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_48_pm_f2f1d1.jpg.jpg" },
+      { name: "Classic Beaded Signet Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_41_pm_ee24ca.jpg.jpg" },
+      { name: "Oval Calligraphy Halo Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_40_pm_2a05d7.jpg.jpg" },
+      { name: "Spiral Pavé Cluster Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_39_pm_ca8fc9.jpg.jpg" },
+      { name: "Starfish Stone-Set Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_38_pm_73d58f.jpg.jpg" },
+      { name: "Geometric Princess-Cut Ring", collection: "18K Italian Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_53_37_pm_63dbe3.jpg.jpg" },
+      { name: "Polished Knot Gold Ring", collection: "21K Gold", type: "Rings", weight: "Upon inquiry", img: "assets/whatsapp_image_2026_12_04_at_5_10_46_pm_9ddf89.jpg.jpg" }
+    ];
+
+    function resetMFilters() {
+      document.getElementById('mcFilter').value = 'All';
+      document.getElementById('mtFilter').value = 'All';
+      renderMCollections();
+    }
+
+    function renderMCollections() {
+      const c = document.getElementById('mcFilter').value;
+      const t = document.getElementById('mtFilter').value;
+      const list = M_ALL.filter(p => (c === 'All' || p.collection === c) && (t === 'All' || p.type === t));
+      document.getElementById('mCount').textContent = `${list.length} ${list.length === 1 ? 'piece' : 'pieces'}`;
+
+      if (!list.length) {
+        document.getElementById('mcGrid').innerHTML = `
+          <div class="col-span-2 p-6 bg-light-surface-container border border-light-outline-variant text-center">
+            <p class="font-body text-body-sm text-light-on-surface-variant mb-3">Available in our Alexandria showrooms. Message us via WhatsApp for details.</p>
+            <button type="button" onclick="resetMFilters()" class="px-4 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase">Show All</button>
+          </div>`;
+        return;
+      }
+
+      document.getElementById('mcGrid').innerHTML = list.map(p => `
+        <article class="bg-light-surface border border-light-outline-variant flex flex-col justify-between">
+          <div class="bg-light-surface-container-lowest aspect-square p-3 flex items-center justify-center">
+            <img src="${p.img}" alt="${p.name}" class="w-4/5 h-4/5 object-contain mix-blend-multiply">
+          </div>
+          <div class="p-3 flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-primary-container">${p.collection}</span>
+            <h3 class="font-headline text-title-md text-light-on-surface">${p.name}</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Weight: ${p.weight}</p>
+            <button type="button" onclick="openMobileModal('${p.name.replace(/'/g,"\\'")}')" class="mt-2 w-full py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase">View Details</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openMobileModal(name) {
+      const p = M_ALL.find(x => x.name === name);
+      if (!p) return;
+      document.getElementById('mModalCol').textContent = p.collection;
+      document.getElementById('mModalImg').src = p.img;
+      document.getElementById('mModalTitle').textContent = p.name;
+      document.getElementById('mModalType').textContent = p.type;
+      document.getElementById('mModalWeight').textContent = 'Weight: ' + p.weight;
+      document.getElementById('mWaNote').textContent = '';
+      document.getElementById('mModal').showModal();
+    }
+
+    (function initMFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const colParam = params.get('collection');
+      const catParam = params.get('category');
+      if (colParam) document.getElementById('mcFilter').value = colParam;
+      if (catParam) document.getElementById('mtFilter').value = catParam;
+      renderMCollections();
+    })();
+  
+;var __x={initMFromQuery:(typeof initMFromQuery==='function'?initMFromQuery:null),openMobileModal:(typeof openMobileModal==='function'?openMobileModal:null),renderMCollections:(typeof renderMCollections==='function'?renderMCollections:null),resetMFilters:(typeof resetMFilters==='function'?resetMFilters:null)};for(var __k in __x){if(__x[__k])window[__k]=__x[__k];}
+})();</script>
+<script src="js/glue.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
